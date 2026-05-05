@@ -1,0 +1,238 @@
+@font-face {
+    font-family: "regularblack";
+    src: url(../fonts/ArchivoBlack-Regular.ttf) format("truetype");
+}
+@font-face {
+    font-family: "fjallaone";
+    src: url(../fonts/FjallaOne-Regular.ttf) format("truetype");
+}
+@font-face {
+    font-family: "bebasneue";
+    src: url(../fonts/BebasNeue-Regular.ttf) format("truetype");
+}
+@font-face {
+    font-family: "firasans";
+    src: url(../fonts/FiraSans-Regular.ttf) format("truetype");
+}
+.textogrande{        font-size: 35px;
+        font-family: "firasans";
+    
+
+    }
+    .fondocolor{
+        background-color: rgb(142, 50, 120);
+        margin: -8px;
+    }
+    .fondocolordrk{ 
+      background-color:   rgb(107, 39, 90);
+          margin: -8px;}
+    .padingdols{padding: 10px;}
+    .padingdolss{padding: 30px;}
+    .padingdol{padding: 50px;}
+
+
+    
+.center{        font-size: 35px;
+        font-family: "firasans";
+ text-align: center;}
+body{
+    background-color: rgb(204, 121, 198);
+}
+.contenedor
+{
+    display: flex;
+}
+.group{background-color: rgb(170, 63, 143);}
+
+.header{
+font-family: "regularblack";
+padding: 25px;
+ } 
+ .naver{
+font-family: "regularblack"; 
+ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+}
+a{
+  
+    text-decoration: none;
+    font-size: 20px;
+    color: rgb(206, 137, 188);
+}
+}
+ .sa{
+display: flex;
+align-items: center;
+justify-content: space-between;
+background-color: rgb(170, 63, 143);
+margin: -8px;
+
+ .pereza{
+     text-decoration: none;
+ }   
+h1{
+     font-family: "regularblack";
+     font-size: 40px;
+     color: #ce89bc;
+     text-decoration: none;
+     }
+}
+.textito2
+{
+        font-size: 25px;
+        font-family: "firasans";
+}
+.hero{
+    background-color: rgb(142, 50, 120);
+
+
+}
+
+.contenedorCardd
+{
+      display: flex;
+}
+
+.contenedorCard
+{
+      background-color: #ce89bc;
+      display: flex;
+      align-items: center;
+       margin: 20px;
+      padding: 10px;
+      max-width: 30%;
+}
+ .descripcion
+{ 
+      font-family: "bebasneue";
+      font-size: 25px;
+      h4{font-size: xx-large;text-align: center;}
+}
+    .imagenicon
+{
+      width: 120px;
+      height: 130px;
+}
+
+.imgsgroup
+ {
+    width: 350px;
+height: 520px;
+    background-color: #ce89bc;
+margin: 20px;
+padding: 25px;
+   text-align: center;
+   h3{font-family: "fjallaone";
+    font-weight: 200%;
+    font-size: 30px;}
+p{font-family: "fjallaone";
+    font-size: 20px;
+ text-align: center}
+
+ }
+ .imgsgroup2
+ {
+    width: 240px;
+height: 500px;
+    background-color: #ce89bc;
+margin: 20px;
+padding: 25px;
+   text-align: center;
+   h3{font-family: "fjallaone";
+    font-weight: 200%;
+    font-size: 30px;}
+p{font-family: "fjallaone";
+    font-size: 20px;
+ text-align: center}
+
+ }
+.Ubicacion{
+    
+    height: 300px;
+}
+.footer
+{
+font-family: "firasans";
+background-color: rgb(107, 39, 90);
+padding: 50px;
+margin: -8px;
+}
+
+ @media (max-width: 992px) 
+ {
+.textogrande
+{      
+     font-size: 25px;
+        
+     font-family: "firasans";
+}
+    .padingdols{padding: 10px;}
+    .padingdolss{padding: 30px;}
+    .padingdol{padding: 50px;}
+.center
+{        
+    font-size: 25px;
+}
+.contenedor
+{
+    display: block;
+}
+.header
+{
+font-family: "regularblack";
+padding: 15px;
+
+    a img
+    { 
+    max-width:120px; 
+    max-height: 50px;
+    }
+} 
+.sa
+{
+    
+     h1
+    {
+     font-size: 20px;
+    }
+  
+}
+
+.group
+{
+   
+display: grid;
+
+}
+
+.textito2
+{
+        font-size: 20px;
+        font-family: "firasans";
+}
+
+    .imagenicon
+{
+    
+margin: 0 auto;
+      width: 80px;
+      height: 80px;
+}
+
+.contenedor
+{display:ruby;}
+.contenedorCard
+{display:grid;}
+.contenedorCardd
+{display:ruby;}
+
+.footer
+{
+max-width: 944px;
+}
+}
+
+
